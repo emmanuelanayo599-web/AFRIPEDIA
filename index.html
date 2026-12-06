@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AfriPedia | Discover Africa. Understand the World.</title>
+  <meta name="description" content="Explore African countries, leaders, history, culture, innovation and knowledge with AfriPedia.">
+  <meta name="theme-color" content="#10243a">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="AfriPedia home">
+        <span class="brand-mark">A</span><span>Afri<span class="brand-accent">Pedia</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav" id="mainNav">
+        <a class="active" href="#home">Home</a>
+        <a href="#countries">Countries</a>
+        <a href="#leaders">Leaders</a>
+        <a href="#history">History</a>
+        <a href="#culture">Culture</a>
+        <a href="#innovation">Innovation</a>
+      </nav>
+      <a class="nav-cta" href="#explore">Explore Africa <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE AFRICAN KNOWLEDGE PLATFORM</div>
+          <h1>Discover Africa.<br><em>Understand the World.</em></h1>
+          <p class="hero-lead">Explore the people, countries, history, cultures and ideas shaping Africa’s past, present and future.</p>
+          <form class="search-form" id="searchForm">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search African knowledge..." aria-label="Search African knowledge">
+            <button type="submit">Search <span>→</span></button>
+          </form>
+          <p class="search-help">Try “Nigeria”, “African history” or “innovation”.</p>
+          <div class="hero-stats">
+            <div><strong>54</strong><span>African countries</span></div>
+            <div><strong>1</strong><span>Connected continent</span></div>
+            <div><strong>∞</strong><span>Stories to discover</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration representing Africa">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="continent">
+            <span class="continent-label">AFRICA</span>
+            <span class="continent-dot dot-one"></span><span class="continent-dot dot-two"></span>
+            <span class="continent-dot dot-three"></span><span class="continent-dot dot-four"></span>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✦</span><div><b>Knowledge</b><small>Rooted in Africa</small></div></div>
+          <div class="floating-note note-bottom"><span class="note-icon note-green">◎</span><div><b>One continent</b><small>Many stories</small></div></div>
+          <div class="hero-caption">A continent of knowledge,<br>waiting to be explored.</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="container"><span>KNOWLEDGE • PEOPLE • CULTURE • HISTORY</span><span>SCROLL TO EXPLORE ↓</span></div></div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">EXPLORE THE CONTINENT</p><h2>Begin with a country.</h2><p class="section-intro">Discover the nations, people and places that make Africa extraordinary.</p></div>
+          <a class="section-link" href="#countries">View country directory <span>↗</span></a>
+        </div>
+        <div class="country-grid" id="countryGrid">
+          <article class="country-card searchable" data-search="nigeria west africa abuja lagos">
+            <div class="country-visual visual-nigeria"><span class="region-tag">WEST AFRICA</span><span class="country-code">NG</span></div>
+            <div class="country-content"><div class="country-title"><h3>Nigeria</h3><span class="flag flag-ng" aria-label="Nigeria flag"></span></div><p>Capital <b>Abuja</b></p><a href="#nigeria" class="card-link">Discover Nigeria <span>→</span></a></div>
+          </article>
+          <article class="country-card searchable" data-search="ghana west africa accra">
+            <div class="country-visual visual-ghana"><span class="region-tag">WEST AFRICA</span><span class="country-code">GH</span></div>
+            <div class="country-content"><div class="country-title"><h3>Ghana</h3><span class="flag flag-gh" aria-label="Ghana flag"></span></div><p>Capital <b>Accra</b></p><a href="#ghana" class="card-link">Discover Ghana <span>→</span></a></div>
+          </article>
+          <article class="country-card searchable" data-search="kenya east africa nairobi">
+            <div class="country-visual visual-kenya"><span class="region-tag">EAST AFRICA</span><span class="country-code">KE</span></div>
+            <div class="country-content"><div class="country-title"><h3>Kenya</h3><span class="flag flag-ke" aria-label="Kenya flag"></span></div><p>Capital <b>Nairobi</b></p><a href="#kenya" class="card-link">Discover Kenya <span>→</span></a></div>
+          </article>
+          <article class="country-card searchable" data-search="south africa southern africa pretoria cape town">
+            <div class="country-visual visual-south-africa"><span class="region-tag">SOUTHERN AFRICA</span><span class="country-code">ZA</span></div>
+            <div class="country-content"><div class="country-title"><h3>South Africa</h3><span class="flag flag-za" aria-label="South Africa flag"></span></div><p>Capital <b>Pretoria</b></p><a href="#south-africa" class="card-link">Discover South Africa <span>→</span></a></div>
+          </article>
+        </div>
+        <p class="search-status" id="searchStatus" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="countries">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">AFRICA, REGION BY REGION</p><h2>Explore the regions.</h2><p class="section-intro">A starting point for discovering the diversity of the continent.</p></div>
+        </div>
+        <div class="region-grid">
+          <a class="region-card" href="#countryGrid"><span class="region-number">01</span><div><h3>West Africa</h3><p>Atlantic coast · Sahel · Gulf of Guinea</p></div><span class="region-arrow">↗</span></a>
+          <a class="region-card" href="#countryGrid"><span class="region-number">02</span><div><h3>East Africa</h3><p>Great Lakes · Horn of Africa · Indian Ocean</p></div><span class="region-arrow">↗</span></a>
+          <a class="region-card" href="#countryGrid"><span class="region-number">03</span><div><h3>North Africa</h3><p>Mediterranean · Sahara · Nile</p></div><span class="region-arrow">↗</span></a>
+          <a class="region-card" href="#countryGrid"><span class="region-number">04</span><div><h3>Central Africa</h3><p>Congo Basin · Equatorial forests</p></div><span class="region-arrow">↗</span></a>
+          <a class="region-card" href="#countryGrid"><span class="region-number">05</span><div><h3>Southern Africa</h3><p>Highlands · deserts · southern coast</p></div><span class="region-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="leaders">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">PEOPLE WHO SHAPE HISTORY</p><h2>African leaders & personalities.</h2><p class="section-intro">Learn about the people who have influenced African societies and nations.</p></div>
+          <a class="section-link" href="#leaders">Explore profiles <span>↗</span></a>
+        </div>
+        <div class="people-grid">
+          <article class="person-card searchable" data-search="nelson mandela south africa anti apartheid president"><div class="person-monogram">NM</div><div class="person-info"><span class="person-category">HISTORICAL LEADER</span><h3>Nelson Mandela</h3><p>South Africa · Anti-apartheid leader</p><a href="#mandela">Read profile →</a></div></article>
+          <article class="person-card searchable" data-search="kwame nkrumah ghana independence president"><div class="person-monogram monogram-gold">KN</div><div class="person-info"><span class="person-category">HISTORICAL LEADER</span><h3>Kwame Nkrumah</h3><p>Ghana · Independence leader</p><a href="#nkrumah">Read profile →</a></div></article>
+          <article class="person-card searchable" data-search="wangari maathai kenya environmental activist nobel"><div class="person-monogram monogram-green">WM</div><div class="person-info"><span class="person-category">INNOVATOR & ACTIVIST</span><h3>Wangari Maathai</h3><p>Kenya · Environmental pioneer</p><a href="#maathai">Read profile →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section history-section" id="history">
+      <div class="container history-layout">
+        <div class="history-copy"><p class="section-kicker">OUR PAST, OUR PRESENT</p><h2>Africa’s story is<br><em>world history.</em></h2><p class="section-intro">From ancient civilizations and powerful kingdoms to independence movements and modern transformation, African history is vast, diverse and deeply connected to the world.</p><a class="button button-light" href="#history-highlights">Explore African history <span>→</span></a></div>
+        <div class="timeline" id="history-highlights">
+          <div class="timeline-item"><span class="timeline-date">ANCIENT</span><div><h3>Ancient civilizations</h3><p>Explore societies such as Kemet, Kush, Aksum and other historic centers of learning and trade.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">MEDIEVAL</span><div><h3>Kingdoms & empires</h3><p>Discover the histories of Ghana, Mali, Songhai, Great Zimbabwe and many more.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">MODERN</span><div><h3>Independence & change</h3><p>Learn about movements for freedom, self-determination and nation-building.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="culture">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">IDENTITY & HERITAGE</p><h2>Culture lives in every story.</h2><p class="section-intro">Explore traditions, languages, creative expression and the everyday knowledge passed across generations.</p></div></div>
+        <div class="culture-grid">
+          <article class="culture-card culture-language searchable" data-search="languages african language"><span class="culture-symbol">Aa</span><h3>Languages</h3><p>Thousands of languages and ways of expressing identity.</p></article>
+          <article class="culture-card culture-art searchable" data-search="art design textiles crafts"><span class="culture-symbol">✳</span><h3>Art & design</h3><p>Patterns, craft, architecture and creative traditions.</p></article>
+          <article class="culture-card culture-music searchable" data-search="music dance festivals"><span class="culture-symbol">♫</span><h3>Music & festivals</h3><p>Rhythm, performance and celebrations across communities.</p></article>
+          <article class="culture-card culture-food searchable" data-search="food cuisine culinary"><span class="culture-symbol">✦</span><h3>Food & cuisine</h3><p>Regional ingredients, culinary heritage and shared meals.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section innovation-section" id="innovation">
+      <div class="container innovation-layout">
+        <div><p class="section-kicker">AFRICA’S NEXT CHAPTER</p><h2>Ideas that move<br>the world forward.</h2><p class="section-intro">Meet African innovators, researchers, founders and creators contributing to science, technology and economic progress.</p><a class="button button-dark" href="#innovation">Discover innovation <span>→</span></a></div>
+        <div class="innovation-panel"><div class="innovation-top"><span>AFRICAN INNOVATION</span><span>✦</span></div><div class="innovation-graphic"><div class="graphic-circle circle-a"></div><div class="graphic-circle circle-b"></div><div class="graphic-center">IDEAS<br><small>IN MOTION</small></div></div><div class="innovation-bottom"><b>Knowledge creates possibility.</b><span>Explore • Learn • Build</span></div></div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-inner"><div><p class="section-kicker">STAY CURIOUS</p><h2>Explore Africa, one story at a time.</h2><p>Join the AfriPedia community for new knowledge and discoveries.</p></div>
+        <form class="newsletter-form" id="newsletterForm"><label class="sr-only" for="emailInput">Email address</label><input type="email" id="emailInput" placeholder="Enter your email address" required><button type="submit">Join the list →</button><small id="newsletterMessage">Newsletter signup demo: connect an email service to collect subscriptions.</small></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-mark">A</span><span>Afri<span class="brand-accent">Pedia</span></span></a><p>Discover Africa. Understand the World.</p><p class="footer-mission">A growing digital library of African knowledge.</p></div>
+      <div class="footer-column"><h4>Explore</h4><a href="#countries">Countries</a><a href="#leaders">Leaders</a><a href="#history">History</a><a href="#culture">Culture</a></div>
+      <div class="footer-column"><h4>AfriPedia</h4><a href="#home">About the project</a><a href="#innovation">Innovation</a><a href="#newsletterForm">Newsletter</a></div>
+      <div class="footer-column"><h4>Information</h4><a href="#home">Editorial principles</a><a href="#home">Privacy policy</a><a href="#home">Contact</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> AfriPedia. All rights reserved.</span><span>Built to celebrate and share African knowledge.</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
